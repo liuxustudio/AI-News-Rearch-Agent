@@ -2,7 +2,7 @@
 
 Ein n8n-Workflow, der täglich KI-Artikel aus RSS-Feeds sammelt, von einem LLM-Agenten auswählen und mit Quellenangaben zusammenfassen lässt und das Ergebnis als HTML-E-Mail per Gmail versendet.
 
-![KI News Recherche Agent Übersicht](screenshot.png)
+![Workflow Übersicht](screenshot.png)
 [Inhalte der E-Mail](Email Nachricht.md)
 
 ## Funktionen
@@ -45,7 +45,7 @@ Schedule Trigger
 
 ## Einrichtung
 
-1. `KI News Recherche Agent.json` in n8n importieren 
+1. `workflow.json` in n8n importieren 
 2. Zugangsdaten anlegen:
    - OpenAI-API-Schlüssel (Chat-Model-Node)
    - Gmail OAuth2 (Gmail-Node)
