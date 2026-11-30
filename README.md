@@ -3,7 +3,7 @@
 Ein n8n-Workflow, der täglich KI-Artikel aus RSS-Feeds sammelt, von einem LLM-Agenten auswählen und mit Quellenangaben zusammenfassen lässt und das Ergebnis als HTML-E-Mail per Gmail versendet.
 
 ![Workflow Übersicht](screenshot of workflow.png)
-[Inhalte der E-Mail](Email Nachricht.md)
+
 
 ## Funktionen
 
